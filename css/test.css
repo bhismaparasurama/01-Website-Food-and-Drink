@@ -1,0 +1,192 @@
+/* NAVBAR */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 1.5rem;
+    background-color: var(--dark-blue);
+    color: var(--white-color);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.brand a {
+    font-size: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    color: var(--blue-color);
+}
+
+.brand .brand-icon {
+    font-size: 30px;
+    color: var(--blue-color);
+}
+
+
+.nav-search {
+    display: flex;
+    align-items: center;
+}
+
+.nav-search .search-icon {
+    padding: 10px;
+    font-size: 20px;
+    background-color: var(--blue-color);
+    color: var(--white-color);
+}
+
+.nav-search input {
+    width: 300px;
+    padding: 12px 20px 12px 5px;
+    outline: none;
+    border: none;
+}
+
+nav ul {
+    display: flex;
+    gap: 40px;
+    position: relative;
+}
+
+.toggler {
+    display: none;
+}
+
+nav ul li {
+    list-style-type: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-size: 15px;
+    color: var(--white-color);
+    letter-spacing: 1.5px;
+    position: relative;
+}
+
+nav ul li a::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    width: 0;
+    height: 1px;
+    background-color: var(--blue-color);
+    transition: .3s;
+}
+
+nav ul li a:hover::before {
+    width: 100%;
+}
+
+.another-nav {
+    display: flex;
+    gap: 20px;
+}
+
+.another-nav .nav-other {
+    font-size: 20px;
+    color: var(--blue-color);
+    cursor: pointer;
+}
+
+.another-nav .nav-other:hover {
+    color: var(--white-color);
+}
+
+.main-container {   
+    padding: 0 3rem;
+}
+
+.home {
+    background: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url(/assets/Images/home.jpg);
+    background-position: center;
+    background-size: cover;
+    padding: 0 3rem;
+    display: flex;
+    gap: 20px;
+    height: 100vh;
+    align-items: center;
+    position: relative;
+}
+
+.home-left {
+    flex: 0 0 60%;
+    color: var(--white-color);
+}
+
+.home-left h1 {
+    font-size: 80px;
+    font-weight: bold;
+}
+
+.home-left h3 {
+    font-size: 45px;
+    letter-spacing: 3px;
+}
+
+.home-left p {
+    color: var(--white-color);
+    opacity: .5;
+    letter-spacing: 2px;
+    margin-top: 20px;
+}
+
+.interaction-btn {
+    display: flex;
+    margin-top: 20px;
+    gap: 20px;
+}
+
+.viewbtns {
+    padding: 10px 20px;
+    background-color: var(--blue-color);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    border: 1px solid transparent;
+}
+
+.viewbtns:hover {
+    background: transparent;
+    border: 1px solid var(--blue-color);
+}
+
+.viewbtns a {
+    text-decoration: none;
+    color: var(--white-color);
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 1px var(--black-color);
+    color: var(--white-color);
+}
+
+.viewbtn {
+    padding: 10px 20px;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    border: 1px solid var(--blue-color);
+}
+
+.viewbtn:hover {
+    background-color: var(--blue-color);
+}
+
+.viewbtn a {
+    text-decoration: none;
+    color: var(--white-color);
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 1px var(--black-color);
+    color: var(--white-color);
+}
